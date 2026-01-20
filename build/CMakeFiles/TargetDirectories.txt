@@ -1,0 +1,3 @@
+/home/ryushinwells/Projects/cppprojects/Memory-Pool/build/CMakeFiles/untitled.dir
+/home/ryushinwells/Projects/cppprojects/Memory-Pool/build/CMakeFiles/edit_cache.dir
+/home/ryushinwells/Projects/cppprojects/Memory-Pool/build/CMakeFiles/rebuild_cache.dir
