@@ -1,8 +1,8 @@
 [
 {
   "directory": "/home/ryushinwells/Projects/cppprojects/Memory-Pool/build",
-  "command": "/usr/sbin/c++   -std=gnu++20 -o CMakeFiles/untitled.dir/main.cpp.o -c /home/ryushinwells/Projects/cppprojects/Memory-Pool/main.cpp",
+  "command": "/usr/sbin/c++   -std=gnu++20 -o CMakeFiles/memory_pool.dir/main.cpp.o -c /home/ryushinwells/Projects/cppprojects/Memory-Pool/main.cpp",
   "file": "/home/ryushinwells/Projects/cppprojects/Memory-Pool/main.cpp",
-  "output": "CMakeFiles/untitled.dir/main.cpp.o"
+  "output": "CMakeFiles/memory_pool.dir/main.cpp.o"
 }
 ]

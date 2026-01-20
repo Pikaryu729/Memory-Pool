@@ -2,8 +2,8 @@
 // Created by ryush on 1/18/2026.
 //
 
-#ifndef UNTITLED_MEMORYPOOL_H
-#define UNTITLED_MEMORYPOOL_H
+#ifndef MEMORYPOOL_H
+#define MEMORYPOOL_H
 #include <cstddef>
 #include <memory>
 
